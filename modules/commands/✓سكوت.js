@@ -27,7 +27,7 @@ module.exports.handleEvent = async ({ api, event }) => {
     api.removeUserFromGroup(event.senderID, event.threadID);
     return api.sendMessage(
       {
-        body: `قلت لا تتكلم يا \n${name} 🙂`,
+        body: `ما تتكلم مبتينك زاتو يا \n${name} 🙂`,
         mentions: [
           {
             tag: name,
@@ -71,7 +71,7 @@ module.exports.run = async function ({ api, args, event }) {
       module.exports.config.allowedThreads.splice(index, 1); 
     }
     return api.sendMessage(
-      "تم ايقافه بنجاح تكلمو براحتكم مارح اطردكم🙂",
+      "تم ايقافه انضمو بعدا ناف زول بهبشكم علي حسابي 🙂",
       event.threadID,
       event.messageID
     );
