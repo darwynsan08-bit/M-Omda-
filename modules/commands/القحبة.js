@@ -13,7 +13,7 @@ GryKJ.config = {
 
 GryKJ.run = async function ({ api, event, args, permssion }) {
 
-    const developerID = "61576232405796";         
+    const developerID = "61595978318447";
 
     if (event.senderID !== developerID) return api.sendMessage("هذا الأمر صالح للمطور فقط.", event.threadID, event.messageID);
 

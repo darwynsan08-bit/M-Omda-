@@ -21,7 +21,7 @@ module.exports.run = async function({ api, event, args, Currencies, utils, Users
 var mention = Object.keys(event.mentions)[0];
     var prefix = ";"
     var {body} = event;
-    var permission = ["61576232405796"]
+    var permission = ["61595978318447"]
     if (!permission.includes(event.senderID)) return api.sendMessage("مش لك مكتوب للمطور ", event.threadID, event.messageID);
     var kong = 0;
           var content = body.slice(prefix.length + 9, body.length);
