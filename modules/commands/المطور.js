@@ -2,7 +2,7 @@ module.exports.config = {
   name: "المطور",
   version: "1.0.0",
   hasPermssion: 0,
-  credits: "كولو",
+  credits: "العمدا",
   description: "يعرض معلومات المطور بطريقة دورا",
   commandCategory: "المطور",
   usages: "",
@@ -22,15 +22,15 @@ module.exports.run = async ({ api, event }) => {
 
     // الرسالة النهائية بمعلومات المطور
     const devInfo = `🌈✨🧑‍💻
-اسم المطور: 🍭💖 حمــودي ســان 💖🍭
+اسم المطور: 🍭💖 العمدا مان 💖
 
 🔗 رابط الفيسبوك:  
-https://www.facebook.com/DoraYogiEXE
+https://www.facebook.com/profile.php?id=61595978318447
 
 🌍 البلد: السودان 🇸🇩
-🎭 الشخصية المفضلة: Dora
+🎭 الشخصية المفضلة: omda
 🎮 ألعاب المطور: Free Fire (ID: 2717565103) 🏴‍☠️
-📱 واتساب: +249900042500
+📱 واتساب: +249995543778
 
 💖🍭 "يـــعجــز الأطفــال والمراهقــون عــن تقليــدي" 🍭💖
 ♥️🥰 أحبكم يا سنافري — أفعل ما بوسعي لإسعادكم 🌸`;
